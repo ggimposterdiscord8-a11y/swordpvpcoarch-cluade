@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "swordcoach",
+	"version": "${version}",
+	"name": "Sword Coach",
+	"description": "Client-side sword PvP training assistant. Observes your own gameplay and teaches; never automates.",
+	"authors": [],
+	"license": "All-Rights-Reserved",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.swordcoach.SwordCoachClient"],
+		"modmenu": ["com.swordcoach.integration.ModMenuIntegration"]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*",
+		"yet_another_config_lib_v3": ">=3.8.2"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
